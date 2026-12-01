@@ -745,6 +745,46 @@ Serves: 2 · Prep: 10 min · Cook: 35 min · Equipment: Paella pan, or a large n
 - The author calls saffron one of the most important ingredients here.
 - Frozen artichoke hearts also work instead of canned (a reader's tip the author agreed with).
 
+## South African Bobotie — With oat bran instead of bread
+Source: Shared recipe text  
+*Copied from text you supplied, including CKE's notes. Traditionally the mince is bound with white bread or toast soaked in milk; this version uses oat bran for extra fibre.*  
+Serves: About 4 · Bake: 35–40 min · Oven: 180 °C / 350 °F, top/bottom heat · Equipment: Large frying pan, baking dish
+
+**Ingredients — Meat**
+- **500 g** minced beef or lamb
+- **4–5 tbsp** (60–75 ml (≈ 25–30 g)) oat bran, instead of slices of bread
+- **100 ml** milk, for soaking the oat bran (CKE used oat milk)
+- **2** onions, finely diced
+- **2 cloves** garlic, minced
+- **2 tbsp** (30 ml) curry powder, adjust to taste
+- **1 tsp** (5 ml) ground turmeric
+- **½ tsp** (2.5 ml) ground cumin
+- **2 tbsp** (30 ml) mango chutney or apricot jam
+- **2 tbsp** (30 ml (≈ 20 g)) raisins or dried apricots, apricots chopped small
+- **1 tbsp** (15 ml) apple cider vinegar or lemon juice
+- Salt and pepper, to taste
+- Butter or oil, for frying and greasing
+- **4–5** bay leaves
+
+**Ingredients — Egg custard topping**
+- **2 medium** eggs
+- **150 ml** milk or double cream, CKE used oat milk
+- **1 pinch** ground turmeric
+- **1 pinch** salt
+
+**Method**
+1. Mix the oat bran with the 100 ml milk in a small bowl and leave to soak for about 10 minutes.
+2. Heat the oven to 180 °C / 350 °F top/bottom heat. Heat a little butter or oil in a large pan and fry the onions and garlic until translucent. Add the curry powder, turmeric and cumin and toast briefly until very fragrant.
+3. Add the mince and fry over medium heat until browned and crumbly.
+4. Stir in the soaked oat bran, chutney, raisins or apricots and vinegar. Season generously with salt and pepper.
+5. Spoon into a greased baking dish, smooth the top and push the bay leaves into the surface.
+6. Whisk the eggs with the 150 ml milk or cream, a pinch of salt and a pinch of turmeric, and pour evenly over the meat.
+7. Bake for 35–40 minutes, until the custard is set and lightly golden.
+
+**Notes**
+- Classically served with yellow turmeric (saffron) rice or basmati rice and a fresh tomato and cucumber salad (sambal).
+- CKE's tip: chop dried organic apricots and soak them together with the oat bran in oat milk.
+
 ---
 
 # Desserts
