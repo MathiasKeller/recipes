@@ -1271,3 +1271,53 @@ Serves: 8 · Prep: 15 min · Cook: 1 hr · Total: 1 hr 15 min · Oven: 175 °C /
 - Mix-ins: nuts, chocolate chips or both. The author also suggests fresh blueberries or raspberries.
 - Butter or olive oil can replace the vegetable oil (author's reply to a reader).
 - A commenter reports it freezes well: freeze individual slices and thaw as needed.
+
+## Christmas Sugar Cookies — With easy icing
+Source: https://sallysbakingaddiction.com/christmas-sugar-cookies/ (Sally's Baking Addiction, Sally McKenney)  
+Makes: 24 cookies (7.5 cm / 3 inch cut-outs) · Yield: About 360 ml / 1½ cups icing · Prep: 2 hr (including chilling) · Bake: 12 min · Total: 2 hr 10 min · Oven: 177 °C / 350 °F · Equipment: Rolling pin, 7.5 cm / 3 inch cookie cutters, 2–3 baking sheets, baking paper or silicone mats, wire rack; piping bag or squeeze bottle (optional)
+
+**Ingredients — Cookie dough**
+- **2¼ cups** (281 g) plain (all-purpose) flour, spooned and levelled, plus extra for rolling
+- **½ tsp** (2.5 ml) baking powder
+- **¼ tsp** (1.25 ml) salt
+- **¾ cup (12 tbsp)** (170 g) unsalted butter, softened, cool to the touch (about 18 °C / 65 °F)
+- **¾ cup** (150 g) granulated sugar
+- **1 large** egg, room temperature
+- **2 tsp** (10 ml) pure vanilla extract
+- **¼–½ tsp** (1.25–2.5 ml) almond extract, optional
+
+**Ingredients — Icing**
+- **3 cups** (360 g) icing (confectioners') sugar
+- **½ tsp** (2.5 ml) pure vanilla extract, use water instead for bright white icing
+- **2 tsp** (10 ml) light corn syrup
+- **4½–5 tbsp** (67–75 ml) water, room temperature
+- **1 pinch** salt
+- gel food colouring and sprinkles, optional
+
+**Method — Dough**
+1. Plan ahead: the dough needs chilling, the cookies must cool completely and the icing takes about 24 hours to set hard. Without that wait you can serve them in 3–4 hours, but the icing won't be firm.
+2. Whisk the flour, baking powder and salt together and set aside.
+3. Beat the butter and sugar on high speed for about 3 minutes, until smooth and creamy. Beat in the egg, vanilla and almond extract (if using) for about 1 minute more, scraping down the bowl as needed.
+4. On low speed, mix in the dry ingredients. The dough will be soft; if it's too sticky to roll, add 15 ml / 1 tbsp more flour.
+5. Divide the dough in half. Roll each half between lightly floured baking paper (or on a floured mat) to an even 6 mm / ¼ inch, adding flour if it sticks.
+6. Lightly flour one rolled sheet, cover with baking paper and stack the second sheet on top. Cover and chill for at least 1–2 hours, or up to 2 days.
+
+**Method — Bake**
+7. Heat the oven to 177 °C / 350 °F and line 2–3 baking sheets. Take out one dough sheet (run your hand underneath if it sticks), cut out shapes and re-roll the scraps. Repeat with the second sheet.
+8. Space the cookies about 7.5 cm / 3 inches apart and bake for 11–12 minutes, until lightly browned at the edges. Turn the tray halfway through if your oven has hot spots.
+9. Cool on the tray for 5 minutes, then move to a wire rack to cool completely.
+
+**Method — Icing and decorating**
+10. Stir the icing sugar, vanilla, corn syrup, 67 ml / 4½ tbsp water and the salt together with a fork, then whisk in about 7.5 ml / ½ tbsp more water. It should fall from the whisk in a ribbon that holds its shape for a few seconds before sinking back in. If it's too thick, thin it with a little more water.
+11. To colour, add gel colouring 1–2 drops at a time. Colours deepen as the icing dries.
+12. Dip the cookies in the icing or pipe it on: outline each cookie first, then fill in the centre. Add sprinkles straight away.
+13. Let the icing set for 24 hours; a tray in the fridge sets faster. The cookies can be eaten before it's fully dry.
+
+**Notes**
+- Decorated cookies keep up to 5 days at room temperature or up to 10 days in the fridge.
+- Freeze baked or decorated cookies for up to 3 months once the icing has fully set, layered between baking paper in a freezer container. Thaw in the fridge or at room temperature.
+- To freeze the dough (up to 3 months): after mixing, divide it, flatten each half into a disc, wrap and freeze. Thaw in the fridge, rest about 1 hour at room temperature, roll to 6 mm, chill the rolled dough 45 minutes to 1 hour, then cut and bake.
+- Leftover icing keeps covered in the fridge for up to 2 days. Bring to room temperature and loosen with a few drops of water.
+- Flavour options: use ¼ tsp almond extract for a lighter flavour, or swap in 1 tsp maple, coconut, lemon or peppermint extract, or 1 tsp pumpkin pie spice or cinnamon. For lemon, add 1 tbsp lemon zest.
+- The corn syrup helps the icing set with a sheen. The author advises keeping it but says it can be left out; readers suggest 2 tsp honey instead.
+- The pinch of salt in the icing balances the sweetness; keep it small. The icing covers 24 cookies with extra for several colours; to halve it, halve everything but keep a tiny pinch of salt.
