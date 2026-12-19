@@ -1321,3 +1321,31 @@ Makes: 24 cookies (7.5 cm / 3 inch cut-outs) · Yield: About 360 ml / 1½ cups i
 - Flavour options: use ¼ tsp almond extract for a lighter flavour, or swap in 1 tsp maple, coconut, lemon or peppermint extract, or 1 tsp pumpkin pie spice or cinnamon. For lemon, add 1 tbsp lemon zest.
 - The corn syrup helps the icing set with a sheen. The author advises keeping it but says it can be left out; readers suggest 2 tsp honey instead.
 - The pinch of salt in the icing balances the sweetness; keep it small. The icing covers 24 cookies with extra for several colours; to halve it, halve everything but keep a tiny pinch of salt.
+
+## Amish Sugar Cookies
+Source: https://www.tasteofhome.com/recipes/amish-sugar-cookies/ (Taste of Home, Sylvia Ford)  
+Makes: About 60 · Prep: 10 min · Bake: 10 min per batch · Oven: 190 °C / 375 °F
+
+**Ingredients**
+- **1 cup** (240 ml (≈ 225 g)) butter, softened
+- **1 cup** (240 ml) rapeseed (canola) oil
+- **1 cup** (240 ml (≈ 200 g)) granulated sugar
+- **1 cup** (240 ml (≈ 120 g)) icing (confectioners') sugar
+- **2 large** eggs, room temperature
+- **1 tsp** (5 ml) vanilla extract
+- **4½ cups** (1080 ml (≈ 560 g)) plain (all-purpose) flour
+- **1 tsp** (5 ml) baking soda
+- **1 tsp** (5 ml) cream of tartar
+
+**Method**
+1. Heat the oven to 190 °C / 375 °F.
+2. In a large bowl, beat the butter, oil and both sugars together. Beat in the eggs until fully combined, then the vanilla.
+3. In another bowl, mix the flour, baking soda and cream of tartar, then gradually add them to the butter mixture.
+4. Drop small teaspoonfuls of dough onto ungreased baking sheets. Bake for 8–10 minutes, until lightly browned, then move to wire racks to cool.
+
+**Notes**
+- Don't leave out the cream of tartar: it provides the acid the baking soda needs to make the cookies rise.
+- The oil stays liquid at room temperature, which keeps the cookies soft for days. Higher-fat (Amish-style) butter makes them richer.
+- Variations: add an icing-sugar glaze (coloured or flavoured with extract), spice blends such as pumpkin pie or chai spice, or swap in almond, orange or lemon extract.
+- Store airtight at room temperature for up to 3 days. A slice of bread in the container keeps them fresh longer and softens cookies that have turned crunchy.
+- To freeze, cool completely, freeze in a single layer on a tray for about 30 minutes, then stack in airtight containers with baking paper between layers. They keep up to 3 months; thaw overnight in the fridge or warm a few in the microwave.
