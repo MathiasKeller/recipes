@@ -785,6 +785,39 @@ Serves: About 4 · Bake: 35–40 min · Oven: 180 °C / 350 °F, top/bottom heat
 - Classically served with yellow turmeric (saffron) rice or basmati rice and a fresh tomato and cucumber salad (sambal).
 - CKE's tip: chop dried organic apricots and soak them together with the oat bran in oat milk.
 
+## Cornbread
+Source: https://sallysbakingaddiction.com/my-favorite-cornbread/ (Sally's Baking Addiction, Sally McKenney)  
+*Presented on the page as a side dish.*  
+Serves: 9 · Prep: 10 min · Cook: 20 min · Total: 1 hr · Oven: 204 °C / 400 °F · Pan: Square baking tin, 22.5 cm / 9 inch (or 20 cm / 8 inch), greased
+
+**Ingredients**
+- **1 cup** (120 g) fine cornmeal
+- **1 cup** (125 g) plain (all-purpose) flour, spooned and levelled
+- **1 tsp** (5 ml) baking powder
+- **½ tsp** (2.5 ml) baking soda
+- **⅛ tsp** (0.6 ml) salt
+- **½ cup (8 tbsp)** (113 g) unsalted butter, melted and slightly cooled
+- **⅓ cup** (67 g) light or dark brown sugar, packed
+- **2 tbsp** (43 g / 30 ml) honey
+- **1 large** egg, room temperature
+- **1 cup** (240 ml) buttermilk, room temperature
+
+**Method**
+1. Heat the oven to 204 °C / 400 °F and grease a 22.5 cm / 9 inch (or 20 cm / 8 inch) square tin.
+2. In a large bowl, whisk the cornmeal, flour, baking powder, baking soda and salt.
+3. In a medium bowl, whisk the melted butter, brown sugar and honey until smooth and thick. Whisk in the egg, then the buttermilk.
+4. Pour the wet mixture into the dry and whisk until just combined; don't overmix.
+5. Pour into the tin and bake until golden and a toothpick pushed into the centre comes out clean: about 20 minutes in a 22.5 cm / 9 inch tin, about 25 minutes in a 20 cm / 8 inch tin.
+6. Let it cool slightly before slicing.
+
+**Notes**
+- Keeps tightly wrapped at room temperature for up to 5 days.
+- Freeze baked cornbread for up to 3 months. Thaw overnight in the fridge, then warm in the microwave or for 10 minutes in a 149 °C / 300 °F oven.
+- No buttermilk? Put 10 ml / 2 tsp lemon juice or white vinegar in a measuring jug, top up with whole milk to 240 ml / 1 cup and leave for 5 minutes. Whole milk gives the richest result; lower-fat or plant milk works in a pinch.
+- Optional add-ins: 1–2 chopped jalapeños, 240 ml / 1 cup blueberries, 120 ml / ½ cup each dried cranberries and walnuts, 240 ml / 1 cup grated cheddar, or 120 ml / ½ cup crumbled bacon (then it's no longer vegetarian).
+- For a heartier, crunchier crust, bake in a 22.5–25 cm / 9–10 inch cast-iron skillet at the same temperature and for the same time.
+- The batter can also be baked as muffins (the author has a separate cornbread muffin recipe for timings).
+
 ---
 
 # Desserts
