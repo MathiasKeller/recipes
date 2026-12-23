@@ -818,6 +818,61 @@ Serves: 9 · Prep: 10 min · Cook: 20 min · Total: 1 hr · Oven: 204 °C / 400 
 - For a heartier, crunchier crust, bake in a 22.5–25 cm / 9–10 inch cast-iron skillet at the same temperature and for the same time.
 - The batter can also be baked as muffins (the author has a separate cornbread muffin recipe for timings).
 
+## The Best Homemade Lasagna — With an easy meat sauce
+Source: https://www.simplyrecipes.com/recipes/lasagna/ (Simply Recipes, Elise Bauer)  
+*Copied from text you supplied, because the page couldn't be fetched automatically.*  
+Serves: 8 · Prep: 15 min · Cook: 1 hr 30 min · Total: 1 hr 45 min · Oven: 190 °C / 375 °F · Pan: Lasagne dish, 22.5 × 32.5 cm / 9 × 13 inch · Equipment: Large pot, large frying pan, 3–4 l / 3–4 quart pot, rimmed baking sheet
+
+**Ingredients — Meat sauce**
+- **2 tsp** (10 ml) extra-virgin olive oil
+- **1 lb** (450 g) minced beef chuck
+- **½ medium** onion, diced (about 180 ml / ¾ cup)
+- **½ large** bell pepper (green, red or yellow), diced (about 180 ml / ¾ cup)
+- **2 cloves** garlic, minced
+- **28 oz can** (794 g can) good-quality tomato sauce
+- **3 oz** (84 g) tomato paste, half a 170 g / 6 oz can
+- **14 oz can** (397 g can) crushed tomatoes
+- **2 tbsp** (30 ml) fresh oregano, chopped; or 10 ml / 2 tsp dried
+- **¼ cup** (60 ml) fresh parsley, chopped and packed, preferably flat-leaf
+- **1 tbsp** (15 ml) Italian seasoning
+- **1 pinch** garlic powder and/or garlic salt
+- **1 tbsp** (15 ml) red or white wine vinegar
+- **1 tbsp–¼ cup** (15–60 ml (≈ 13–50 g)) sugar, to taste, optional
+- Salt
+
+**Ingredients — To assemble**
+- **½ lb** (225 g) dried lasagne sheets, you need 9 unbroken sheets
+- **15 oz** (420 g) ricotta
+- **1½ lb (24 oz)** (675 g) mozzarella, grated or sliced
+- **¼ lb (4 oz)** (112 g) Parmesan, freshly grated
+
+**Method — Meat sauce**
+1. Put a large pot of salted water on high heat for the pasta (15 ml / 1 tbsp salt for every 1.9 l / 2 quarts water). It takes a while to boil, so make the sauce meanwhile.
+2. Heat the 10 ml / 2 tsp oil in a large frying pan over medium-high heat and cook the beef until lightly browned all over. Lift it out with a slotted spoon and pour off all but 15 ml / 1 tbsp of the fat.
+3. Cook the pepper and onion in the pan for 4–5 minutes, until the onion is translucent and the pepper soft. Add the garlic for 30 seconds more.
+4. Return the beef, stir, turn the heat to low and cook for another 5 minutes.
+5. Move the beef mixture to a 3–4 l / 3–4 quart pot. Add the crushed tomatoes, tomato sauce and tomato paste, then the parsley, oregano and Italian seasoning (adjusting to taste) and a sprinkle of garlic powder and/or garlic salt.
+6. Sprinkle in the vinegar. Add sugar one tablespoon at a time, tasting after each; how much you need depends on how acidic the tomatoes are. Salt to taste, remembering the Parmesan will add salt later.
+7. Bring to a simmer, then lower the heat and keep it at a gentle simmer for 15–45 minutes, stirring often and scraping the bottom so nothing catches. Take off the heat.
+
+**Method — Lasagne sheets**
+8. Cook the lasagne sheets in the boiling water until al dente, following the packet. Stir often and keep the water at a full rolling boil so they don't stick.
+9. Drain, rinse with cool water and gently separate any that stick. Lay them on a lightly oiled rimmed baking sheet, turning once so they're coated all over.
+
+**Method — Assemble and bake**
+10. Heat the oven to 190 °C / 375 °F.
+11. Spread 240 ml / 1 cup sauce over the bottom of the dish. Lay about 3 sheets lengthwise on top (the edges may overlap), then ladle over a third of the remaining sauce.
+12. Scatter over a third of the mozzarella, dot half the ricotta every 5 cm / 2 inches, and sprinkle half the Parmesan over the ricotta.
+13. Add a second layer of sheets, then half the remaining sauce, half the remaining mozzarella and the rest of the ricotta and Parmesan.
+14. Finish with a last layer of sheets, the rest of the sauce and the rest of the mozzarella.
+15. Cover with foil, tenting it so it doesn't touch the pasta or sauce, and bake for 45 minutes. For a crustier top and edges, uncover for the last 10 minutes.
+16. Let it cool for at least 15 minutes before serving.
+
+**Notes**
+- The lasagne sheets can be cooked in advance.
+- Leftovers keep about 5 days; store with the foil tent on, keeping it off the sauce. Reheat in the oven or microwave.
+- Lasagne freezes well.
+
 ---
 
 # Desserts
