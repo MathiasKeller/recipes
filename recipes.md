@@ -1437,3 +1437,43 @@ Makes: About 60 · Prep: 10 min · Bake: 10 min per batch · Oven: 190 °C / 375
 - Variations: add an icing-sugar glaze (coloured or flavoured with extract), spice blends such as pumpkin pie or chai spice, or swap in almond, orange or lemon extract.
 - Store airtight at room temperature for up to 3 days. A slice of bread in the container keeps them fresh longer and softens cookies that have turned crunchy.
 - To freeze, cool completely, freeze in a single layer on a tray for about 30 minutes, then stack in airtight containers with baking paper between layers. They keep up to 3 months; thaw overnight in the fridge or warm a few in the microwave.
+
+## Caramelised Pears — Quick skillet recipe
+Source: https://vintagekitchennotes.com/caramelized-pears/ (Vintage Kitchen Notes, Paula Montenegro)  
+Serves: 6 · Prep: 10 min · Cook: 15 min · Total: 25 min · Equipment: Large frying pan, 30 cm / 12 inch; melon baller or small spoon
+
+**Ingredients — Pears**
+- **3** ripe but firm pears, Bosc, Anjou or Bartlett (Williams)
+- **1 tsp** (5 ml) lemon juice
+- **2 tbsp** (30 ml) unsalted butter
+
+**Ingredients — Caramel sauce**
+- **3 tbsp** (45 ml (≈ 40 g)) brown sugar
+- **2 tbsp** (30 ml) maple syrup
+- **1 tsp** (5 ml) vanilla extract
+- **1 tsp** (5 ml) ground cinnamon
+- **¼ tsp** (1.25 ml) ground ginger
+- **1 pinch** ground nutmeg
+- **1 pinch** salt
+- **4 tbsp** (60 ml) water
+
+**Ingredients — To serve (optional)**
+- toasted flaked almonds, pecans or walnuts
+- vanilla ice cream, whipped cream or Greek yogurt
+
+**Method**
+1. Halve the pears lengthwise and scoop out the cores with a melon baller or small spoon, leaving the stalk on one half for looks. Brush the cut sides with the lemon juice so they don't brown.
+2. If using nuts, toast them first in the dry pan over medium-low heat for 2–3 minutes, then set aside.
+3. Melt the butter in the pan over medium-low heat. Lay the pears in cut side down and cook for 4–5 minutes without moving them, until deeply golden underneath.
+4. Turn the pears and cook for 2–3 minutes more (less if they're soft), then move them to a plate.
+5. Turn the heat to low. Add the brown sugar, maple syrup, vanilla, cinnamon, ginger, nutmeg, salt and 60 ml / 4 tbsp water to the butter and stir until the sugar dissolves.
+6. Return the pears cut side up and cook for 2 minutes, spooning the sauce over them. Turn them cut side down and cook for 1–2 minutes more, until the sauce is glossy and slightly thickened and a small knife slides into the thickest part with little resistance. Don't overcook: the caramel keeps thickening and hardens as it cools.
+7. Serve warm, plain or with ice cream, whipped cream or Greek yogurt, extra sauce and the toasted nuts.
+
+**Notes**
+- Don't move the pears for the first 4–5 minutes, or they won't form a crust. Keep the heat at medium-low: high heat browns the outside before the inside softens.
+- Riper pears brown faster; if they're soft, check underneath after about 3 minutes. Bosc holds its shape best; Bartlett (Williams) is sweetest but softens fastest.
+- A 30 cm / 12 inch pan fits all six halves. In a 25 cm / 10 inch pan, cook in two batches so they don't steam.
+- Take the sauce off the heat while it's still a little loose. If it gets too thick or hardens, stir in 15 ml / 1 tbsp water over low heat. If it tastes bitter, it has burned and needs remaking. Take care: hot sugar burns badly.
+- Peeling is optional; leaving the skin on helps the halves hold their shape. Slices work too, cooked about 2 minutes per side.
+- Also good over porridge, pancakes, waffles or French toast, over cinnamon ice cream, or with chocolate sauce.
